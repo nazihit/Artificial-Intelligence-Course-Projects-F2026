@@ -1,21 +1,32 @@
 # Artificial Intelligence
 
-**University of Tehran** · Fall 2026 (پاییز ۱۴۰۵)
+**University of Tehran** · Fall 2026 (پاییز ۱۴۰۵) · Python and Jupyter
 
-Three Python notebooks explore how to choose an action when the hard part is searching a large state space, anticipating an opponent, or learning from delayed rewards.
+Three notebooks explore how an agent chooses its next action. The first searches a maze, the second evolves cipher keys and plans against an opponent, and the third learns a landing policy from rewards.
 
-## Computer assignments
+## One maze, two searches
 
-| Assignment | Focus | Materials |
+![Map 01 at the start, after four moves and after eight moves. BFS visited 213 nodes and weighted A* visited 77.](CA1/Report/maze-route.png)
+
+On [map 01](CA1/Source/maps/map01.txt), both breadth-first search and weighted A* (weight 1.5) painted all 18 tiles in **eight moves**. Both found `DLDLURDL`. The heuristic reduced the search from 213 to 77 visited nodes on this board.
+
+## Projects and results
+
+| Project | Experiment | Recorded result |
 | --- | --- | --- |
-| [CA1 · Maze Paint](CA1/) | Find a short route that paints every open tile and compare the search effort of three heuristics. | [Notebook](CA1/Source/notebook.ipynb) · [Assignment](CA1/Description/CA1-Assignment.pdf) |
-| [CA2 · Genetic search and Quoridor](CA2/) | Recover substitution keys from language statistics and compare minimax with alpha-beta pruning in Quoridor. | [Notebook](CA2/Source/CA2_Genetic_Game.ipynb) · [Assignment](CA2/Description/CA2-Assignment.pdf) |
-| [CA3 · Lunar Lander](CA3/) | Train a landing policy near the pad and measure how it behaves when the starting height changes. | [Notebook](CA3/Source/lunar_lander.ipynb) · [Assignment](CA3/Description/CA3-Assignment.pdf) |
+| [CA1 · Maze Paint](CA1/) | Compare five search algorithms and three heuristics. | [Benchmarks on ten maps](CA1/Report/Results/) · [Notebook](CA1/Source/notebook.ipynb) |
+| [CA2 · Genetic search and Quoridor](CA2/) | Recover substitution keys using n-gram scores, then compare adversarial search strategies. | On the opening board at depth two, alpha-beta visited **163 nodes** to minimax’s **1,145** and returned the same value. [Notebook](CA2/Source/CA2_Genetic_Game.ipynb) |
+| [CA3 · Lunar Lander](CA3/) | Train a tabular Q-learning policy near the landing pad and test its response to higher starts. | The policy landed on **73 of 100** held-out near-pad trials. Its landing rate fell to **0%** from the standard high start. [Notebook](CA3/Source/lunar_lander.ipynb) |
 
-## Where to start
+## Reproduce the maze comparison
 
-On the opening Quoridor board at depth two, minimax visited **1,145 nodes**. Alpha-beta pruning returned the same value after **163**. The [game-tree notebook](CA2/Source/CA2_Genetic_Game.ipynb) includes the comparison.
+From the repository root, use a fresh Python environment.
 
-## Running the examples
+```sh
+cd CA1/Source
+python3 -m pip install -r requirements.txt
+python3 main.py maps/map01.txt --algo BFS
+python3 main.py maps/map01.txt --algo WEIGHTED_A_STAR --weight 1.5
+```
 
-Run Jupyter from the project’s `Source` directory so relative paths resolve. The exercises as distributed are in `Description/Starter`. The completed notebooks include the reports and recorded results. Use a separate environment for each project, especially the two that use different Pygame distributions.
+Each run prints the path, node count and progress after each move. The project guides link to the assignment briefs and starter files. Use separate environments for CA2 and CA3 because they depend on different Pygame distributions.
