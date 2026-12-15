@@ -1,11 +1,3 @@
-# Keep the language summary focused on the project implementations.
-CA2/quoridor_engine.py linguist-vendored
-CA2/quoridor_tools.py linguist-vendored
-CA2/quoridor_ui.py linguist-vendored
-*.v linguist-language=Verilog
-*.sv linguist-language=SystemVerilog
-*.m linguist-language=MATLAB
-*.mem -diff
-*.sh text eol=lf
-*.pl text eol=lf
-CA1/index.html linguist-vendored
+*.ipynb -text
+
+# Preserve course handouts and submitted outputs byte for byte.
