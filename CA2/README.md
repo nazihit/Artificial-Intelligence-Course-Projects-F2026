@@ -4,6 +4,8 @@
 
 The [notebook](CA2_Genetic_Game.ipynb) uses genetic search to recover substitution keys and game trees to choose moves in Quoridor.
 
+[Assignment](Assignment.pdf)
+
 **Skills practiced**  
 N-gram scoring · Permutation crossover · Minimax · Alpha-beta pruning · Expectimax
 

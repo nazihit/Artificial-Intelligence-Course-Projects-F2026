@@ -26,3 +26,4 @@ incremental_db/
 output_files/
 simulation/
 debug_out/
+/CA3/runs/

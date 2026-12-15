@@ -8,3 +8,4 @@ CA2/quoridor_ui.py linguist-vendored
 *.mem -diff
 *.sh text eol=lf
 *.pl text eol=lf
+CA1/index.html linguist-vendored

@@ -4,13 +4,13 @@
 
 Three Python notebooks explore how to choose an action when the hard part is searching a large state space, anticipating an opponent, or learning from delayed rewards.
 
-## Projects
+## Computer assignments
 
-| Project | What it does | Key skills |
+| Assignment | Focus | Materials |
 | --- | --- | --- |
-| [CA1 · Maze Paint](https://github.com/nazihit/Maze-Paint-Search) | Find a short route that paints every open tile and compare the search effort of three heuristics. | Graph search, A* heuristic design |
-| [CA2 · Genetic search and Quoridor](CA2/) | Recover substitution keys from language statistics and compare minimax with alpha-beta pruning in Quoridor. | N-gram scoring, Permutation crossover |
-| [CA3 · Lunar Lander](https://github.com/nazihit/Lunar-Lander-Q-Learning) | Train a landing policy near the pad and measure how it behaves when the starting height changes. | State discretization, Tabular Q-learning |
+| [CA1 · Maze Paint](CA1/) | Find a short route that paints every open tile and compare the search effort of three heuristics. | [Assignment](CA1/Assignment.pdf) |
+| [CA2 · Genetic search and Quoridor](CA2/) | Recover substitution keys from language statistics and compare minimax with alpha-beta pruning in Quoridor. | [Assignment](CA2/Assignment.pdf) |
+| [CA3 · Lunar Lander](CA3/) | Train a landing policy near the pad and measure how it behaves when the starting height changes. | [Assignment](CA3/Assignment.pdf) |
 
 ## Where to start
 
